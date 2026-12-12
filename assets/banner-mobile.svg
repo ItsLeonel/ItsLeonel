@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="210" viewBox="0 0 460 210" role="img" aria-labelledby="title">
+  <title id="title">Leonel Morales · Software Engineering · Quito, Ecuador</title>
+  <defs>
+    <linearGradient id="ground" x2="1" y2=".45">
+      <stop stop-color="#0b1729"/>
+      <stop offset="1" stop-color="#26343e"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="210" rx="12" fill="url(#ground)"/>
+  <g fill="none" stroke="#436071">
+    <path d="M22 49h416 M22 161h416"/>
+  </g>
+  <path d="M23 20v15h10m6 0V20l7 8 7-8v15" fill="none" stroke="#75efdb" stroke-width="2.7"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="65" y="34" fill="#d7e5e9" font-family="Consolas, monospace" font-size="15">@ItsLeonel</text>
+    <text x="22" y="103" fill="white" font-weight="700" font-size="49" letter-spacing="-2">Leonel Morales</text>
+    <text x="23" y="138" fill="#a4f5e8" font-size="24">Software Engineering</text>
+    <text x="23" y="191" fill="#dee8ed" font-size="17">Quito, Ecuador</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m308 195 23-9 14-15 12 10 15-19 12 9 11-4 16 13 27 6" stroke="#80e4d9" stroke-width="1.5"/>
+    <path d="m308 195 29-5 10-12 10 8 17-15 11 6 11-4 15 10 27 3 M308 195l33-2 7-7 12 5 15-11 13 3 10-5 15 8h25" stroke="#48888c"/>
+  </g>
+</svg>
