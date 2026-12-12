@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="510" height="93" viewBox="0 0 510 93" role="img" aria-labelledby="title">
+  <title id="title">Scripta Solutions · Software · Intelligence · Automation</title>
+  <g font-family="Segoe UI,Arial,sans-serif">
+<defs><linearGradient id="base" x2="1" y2=".6"><stop stop-color="#080f17"/><stop offset=".58" stop-color="#101d29"/><stop offset="1" stop-color="#0a1525"/></linearGradient><linearGradient id="blue" x2="1" y2=".65"><stop stop-color="#60dcff"/><stop offset="1" stop-color="#208bee"/></linearGradient></defs><rect x="1" y="1" width="508" height="91" rx="13" fill="url(#base)" stroke="#334c61"/><path d="M21 41 37 25h32l-9 10H41l-8 8h24l8 8-19 18H18l10-10h16l8-8H29Z" fill="url(#blue)"/><text x="84" y="43" font-size="29" fill="#f0f6fd" font-weight="680" >Scripta Solutions</text><text x="85" y="68" font-size="17" fill="#81d4ec" font-weight="400" >Software · Intelligence · Automation</text>
+  </g>
+</svg>

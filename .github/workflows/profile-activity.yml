@@ -1,0 +1,30 @@
+name: Refresh public profile activity
+on:
+  schedule:
+    - cron: "26 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'ItsLeonel/ItsLeonel' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub activity and regenerate both cards
+        run: python3 scripts/update_activity.py
+      - name: Publish updated cards when their contents change
+        run: |
+          git add -- assets/activity.svg assets/activity-mobile.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh public GitHub activity"
+            git push
+          fi

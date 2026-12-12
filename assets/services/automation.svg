@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392" height="90" viewBox="0 0 392 90" role="img" aria-labelledby="title">
+  <title id="title">Process Automation. n8n workflows, repetitive task automation and integrations between existing systems.</title>
+  <g font-family="Segoe UI,Arial,sans-serif">
+<rect x="1" y="1" width="390" height="88" rx="10" fill="#101c27" stroke="#2a4051"/><g transform="translate(15 14) scale(0.9166666666666666)" fill="none" stroke="#67d7e2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6l4-6h7M9 12l4 6h7M2 10h3v4H2zM19 4h3v4h-3zM19 16h3v4h-3z"/></g><text x="49" y="31" font-size="19" fill="#eff5fc" font-weight="650" >Process Automation</text><text x="16" y="54" font-size="15" fill="#c6d7e5" font-weight="400" >n8n workflows, repetitive task automation</text><text x="16" y="72" font-size="15" fill="#c6d7e5" font-weight="400" >and integrations between existing systems.</text>
+  </g>
+</svg>
