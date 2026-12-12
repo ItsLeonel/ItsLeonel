@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg">
-  <img src="./assets/banner.svg" width="100%" alt="Leonel Morales · Software Engineering Student · Escuela Politécnica Nacional (EPN) · Quito, Ecuador">
+  <source media="(max-width: 600px)" srcset="./assets/banner-mobile-v2.svg">
+  <img src="./assets/banner-v2.svg" width="100%" alt="Leonel Morales · Software Engineering Student · Escuela Politécnica Nacional (EPN) · Quito, Ecuador">
 </picture>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/typing-still.svg">
@@ -17,8 +17,8 @@ I build practical digital solutions focused on functionality, scalability, secur
 Through **Scripta Solutions**, I offer technology-driven solutions for individuals and businesses.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/interests-mobile.svg">
-  <img src="./assets/interests.svg" width="720" alt="Software Development · AI &amp; Process Automation · Software Architecture &amp; Cloud">
+  <source media="(max-width: 600px)" srcset="./assets/interests-mobile-v2.svg">
+  <img src="./assets/interests-v2.svg" width="720" alt="Software Development · AI &amp; Process Automation · Software Architecture &amp; Cloud">
 </picture>
 
 <h2><img src="./assets/icons/featured.svg" width="23" height="23" alt=""> Featured Projects</h2>
@@ -44,15 +44,15 @@ Through **Scripta Solutions**, I offer technology-driven solutions for individua
 Technologies and engineering practices I use in academic projects, practical work and independent development. The implementation links below provide selected examples of my work.
 
 <p>
-  <img src="./assets/skills/backend.svg" width="270" alt="Backend Development · Java, Python, FastAPI, Node.js, REST APIs">
-  <img src="./assets/skills/frontend.svg" width="270" alt="Frontend Development · React, TypeScript, JavaScript, HTML5, CSS3">
-  <img src="./assets/skills/automation.svg" width="270" alt="AI &amp; Automation · OpenAI, Codex, n8n, LLMs, AI Agents, Workflow Automation">
-  <img src="./assets/skills/data.svg" width="270" alt="Databases · MySQL, MongoDB, SQLite, SQL">
-  <img src="./assets/skills/delivery.svg" width="270" alt="DevOps &amp; Cloud · Docker, Git, GitHub Actions, Linux">
-  <img src="./assets/skills/quality.svg" width="270" alt="Software Quality &amp; Testing · JUnit, Vitest, Playwright, Postman">
-  <img src="./assets/skills/security.svg" width="270" alt="Cybersecurity · Suricata, nftables, Network Security">
-  <img src="./assets/skills/architecture.svg" width="270" alt="Software Architecture · Clean Architecture, Modular Monolith, UML, Software Design">
-  <img src="./assets/skills/planning.svg" width="270" alt="Engineering &amp; Planning · Scrum, Jira, Azure DevOps, Requirements Engineering, Project Planning">
+  <img src="./assets/skills/backend-v2.svg" width="270" alt="Backend Development · Java, Python, FastAPI, Node.js, REST APIs">
+  <img src="./assets/skills/frontend-v2.svg" width="270" alt="Frontend Development · React, TypeScript, JavaScript, HTML5, CSS3">
+  <img src="./assets/skills/automation-v2.svg" width="270" alt="AI &amp; Automation · OpenAI, Codex, n8n, LLMs, AI Agents, Workflow Automation">
+  <img src="./assets/skills/data-v2.svg" width="270" alt="Databases · MySQL, MongoDB, SQLite, SQL">
+  <img src="./assets/skills/delivery-v2.svg" width="270" alt="DevOps &amp; Cloud · Docker, Git, GitHub Actions, Linux">
+  <img src="./assets/skills/quality-v2.svg" width="270" alt="Software Quality &amp; Testing · JUnit, Vitest, Playwright, Postman">
+  <img src="./assets/skills/security-v2.svg" width="270" alt="Cybersecurity · Suricata, nftables, Network Security">
+  <img src="./assets/skills/architecture-v2.svg" width="270" alt="Software Architecture · Clean Architecture, Modular Monolith, UML, Software Design">
+  <img src="./assets/skills/planning-v2.svg" width="270" alt="Engineering &amp; Planning · Scrum, Jira, Azure DevOps, Requirements Engineering, Project Planning">
 </p>
 
 <details>
