@@ -10,11 +10,15 @@
 
 <h2><img src="./assets/icons/about.svg" width="23" height="23" alt=""> About Me</h2>
 
-I started studying Software Engineering at **Escuela Politécnica Nacional** in 2023 and am now in my sixth semester in Quito, Ecuador. I enjoy connecting what people see on screen with the services behind it. Building a plant’s photo history and an order-processing API drew me toward software architecture, process automation and the quality and security of the systems I build. I’m also exploring AI and cloud computing.
+I am a Software Engineering student at **Escuela Politécnica Nacional (EPN)**, specializing in backend and frontend development, software architecture, artificial intelligence and process automation.
+
+I build practical digital solutions focused on functionality, scalability, security and software quality, combining technical development with engineering and project management practices.
+
+Through **Scripta Solutions**, I offer technology-driven solutions for individuals and businesses.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/interests-mobile.svg">
-  <img src="./assets/interests.svg" width="720" alt="Software Development · Process Automation · AI &amp; Cloud Computing">
+  <img src="./assets/interests.svg" width="720" alt="Software Development · AI &amp; Process Automation · Software Architecture &amp; Cloud">
 </picture>
 
 <h2><img src="./assets/icons/featured.svg" width="23" height="23" alt=""> Featured Projects</h2>
@@ -37,18 +41,18 @@ I started studying Software Engineering at **Escuela Politécnica Nacional** in 
 
 <h2><img src="./assets/icons/stack.svg" width="23" height="23" alt=""> Tech Stack</h2>
 
-These tools and techniques appear in my public project work. Each category links to an implementation, configuration or merged contribution.
+Technologies and engineering practices I use in academic projects, practical work and independent development. The implementation links below provide selected examples of my work.
 
 <p>
-  <a href="https://github.com/TheJhonatan144/LogistIA/pull/1"><img src="./assets/skills/backend.svg" width="270" alt="Backend Development · Java, Python, FastAPI, Node.js and Pydantic"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha/pull/31"><img src="./assets/skills/frontend.svg" width="270" alt="Frontend Development · React, TypeScript, JavaScript, HTML5, CSS3 and Phaser"></a>
-  <a href="https://github.com/AndresVeas/sokoban-project/pull/6"><img src="./assets/skills/desktop.svg" width="270" alt="Desktop Development · Java, Swing and JavaFX"></a>
-  <a href="https://github.com/TheJhonatan144/LogistIA/pull/1"><img src="./assets/skills/automation.svg" width="270" alt="AI &amp; Automation · Simulated language-model responses and order workflows"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha/pull/63"><img src="./assets/skills/data.svg" width="270" alt="Databases · MySQL, SQLite, JDBC and IndexedDB"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha/pull/58"><img src="./assets/skills/delivery.svg" width="270" alt="DevOps &amp; Cloud · Docker, Git, GitHub Actions and Maven"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha/blob/main/frontend/playwright.config.ts"><img src="./assets/skills/quality.svg" width="270" alt="Software Quality &amp; Testing · Playwright and regression tests"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha/pull/68"><img src="./assets/skills/security.svg" width="270" alt="Cybersecurity · Role checks and session isolation"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha/pull/72"><img src="./assets/skills/architecture.svg" width="270" alt="Architecture &amp; Engineering · UML, modular monolith and Clean Architecture"></a>
+  <img src="./assets/skills/backend.svg" width="270" alt="Backend Development · Java, Python, FastAPI, Node.js, REST APIs">
+  <img src="./assets/skills/frontend.svg" width="270" alt="Frontend Development · React, TypeScript, JavaScript, HTML5, CSS3">
+  <img src="./assets/skills/automation.svg" width="270" alt="AI &amp; Automation · OpenAI, Codex, n8n, LLMs, AI Agents, Workflow Automation">
+  <img src="./assets/skills/data.svg" width="270" alt="Databases · MySQL, MongoDB, SQLite, SQL">
+  <img src="./assets/skills/delivery.svg" width="270" alt="DevOps &amp; Cloud · Docker, Git, GitHub Actions, Linux">
+  <img src="./assets/skills/quality.svg" width="270" alt="Software Quality &amp; Testing · JUnit, Vitest, Playwright, Postman">
+  <img src="./assets/skills/security.svg" width="270" alt="Cybersecurity · Suricata, nftables, Network Security">
+  <img src="./assets/skills/architecture.svg" width="270" alt="Software Architecture · Clean Architecture, Modular Monolith, UML, Software Design">
+  <img src="./assets/skills/planning.svg" width="270" alt="Engineering &amp; Planning · Scrum, Jira, Azure DevOps, Requirements Engineering, Project Planning">
 </p>
 
 <details>
@@ -60,14 +64,9 @@ These tools and techniques appear in my public project work. Each category links
 
 <h2><img src="./assets/icons/learning.svg" width="23" height="23" alt=""> Currently Learning</h2>
 
-I’m studying or planning to explore the tools below. I’ve used Playwright in Kawsapacha and want to deepen my testing practice.
+Tools I am learning or planning to explore further.
 
-<p>
-  <img src="./assets/learning/automation.svg" width="386" alt="Automation &amp; AI · n8n, Ollama and AI Agents">
-  <img src="./assets/learning/cloud.svg" width="386" alt="Cloud &amp; Delivery · AWS and Jenkins">
-  <img src="./assets/learning/quality.svg" width="386" alt="Quality &amp; Security · SonarQube, Playwright, Selenium, k6 and OWASP ZAP">
-  <img src="./assets/learning/engineering.svg" width="386" alt="Engineering &amp; Planning · StrictDoc, Jira and Software Architecture">
-</p>
+<img src="./assets/learning/tools.svg" width="720" alt="AWS, Jenkins, SonarQube, Selenium, k6, OWASP ZAP, StrictDoc and Ollama">
 
 <h2><img src="./assets/icons/future.svg" width="23" height="23" alt=""> Future Projects</h2>
 
