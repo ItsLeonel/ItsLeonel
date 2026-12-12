@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="24" viewBox="0 0 133 24" role="img" aria-labelledby="title">
+  <title id="title">GitHub Actions</title>
+  <rect width="133" height="24" rx="5" fill="#285ba0"/>
+  <g fill="white" font-family="'Segoe UI',Arial,sans-serif">
+    <text x="11" y="16.6" text-anchor="middle" font-size="12" font-weight="700">▶</text>
+    <text x="23" y="16.6" font-size="13" font-weight="600">GitHub Actions</text>
+  </g>
+</svg>

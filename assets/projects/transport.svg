@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="192" viewBox="0 0 260 192" role="img" aria-labelledby="title desc">
+  <title id="title">Transport system</title><desc id="desc">Bus and owner management. I built registration screens and the SQL data-access classes. Java, Swing, JDBC.</desc>
+  <rect x=".7" y=".7" width="258.6" height="190.6" rx="13" fill="#101925" stroke="#364354" stroke-width="1.4"/>
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <g transform="translate(16 21) scale(1.15)" stroke="#49dce8" color="#49dce8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="16" rx="4"/><path d="M3 12h18M12 5v7M6 19v3m12-3v3"/><circle cx="7" cy="15.5" r="1" fill="currentColor"/><circle cx="17" cy="15.5" r="1" fill="currentColor"/></g>
+    <text x="53" y="34" fill="#f0f5fc" font-size="20" font-weight="700">Transport system</text>
+    <text x="54" y="52" fill="#aebdd1" font-size="10.5" font-weight="600" letter-spacing=".8">DESKTOP APPLICATION</text>
+    <path d="M16 66h228" stroke="#253342"/>
+    <text x="16" y="88" font-size="14.5" fill="#dbe4f0"><tspan x="16">Bus and owner management.</tspan><tspan x="16" dy="21">I built registration screens and</tspan><tspan x="16" dy="21">the SQL data-access classes.</tspan></text>
+    <rect x="16" y="151" width="44.4" height="23" rx="11.5" fill="#47243a"/><text x="38.2" y="167" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ffa4bb">Java</text>
+    <rect x="65.4" y="151" width="51" height="23" rx="11.5" fill="#233655"/><text x="90.9" y="167" text-anchor="middle" font-size="11.5" font-weight="600" fill="#adc9ff">Swing</text>
+    <rect x="121.4" y="151" width="44.4" height="23" rx="11.5" fill="#18463d"/><text x="143.6" y="167" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93e2bb">JDBC</text>
+  </g>
+</svg>

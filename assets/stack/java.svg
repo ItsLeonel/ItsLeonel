@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="24" viewBox="0 0 60 24" role="img" aria-labelledby="title">
+  <title id="title">Java</title>
+  <rect width="60" height="24" rx="5" fill="#95451b"/>
+  <g fill="white" font-family="'Segoe UI',Arial,sans-serif">
+    <text x="11" y="16.6" text-anchor="middle" font-size="12" font-weight="700">J</text>
+    <text x="23" y="16.6" font-size="13" font-weight="600">Java</text>
+  </g>
+</svg>
