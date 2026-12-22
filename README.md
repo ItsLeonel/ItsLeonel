@@ -10,7 +10,9 @@
 
 <h2><img src="./assets/icons/about.svg" width="23" height="23" alt=""> About Me</h2>
 
-I’m a Software Engineering student at **Escuela Politécnica Nacional** in Quito. I build APIs, automate workflows with **n8n**, and turn data from different sources into reports. I’m looking for a software development internship.
+I’m a Software Engineering student at **Escuela Politécnica Nacional** in Quito, Ecuador. I build REST APIs, work with relational databases, and automate workflows with **n8n**.
+
+In LogistIA, I worked with **Qwen** models through Ollama to extract order details from Telegram messages. In Kawsapacha, I led a student team and added CSV reports to help community members track their garden activities. I’m seeking an internship focused on **software development, data integration, and automation**.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/compact/focus-mobile.svg">
@@ -28,9 +30,11 @@ I’m a Software Engineering student at **Escuela Politécnica Nacional** in Qui
 <h2><img src="./assets/icons/stack.svg" width="23" height="23" alt=""> Tech Stack</h2>
 
 <p align="center">
-  <img src="./assets/compact/languages-v3.svg" width="210" alt="Languages · Python, TypeScript, Java, JavaScript">
-  <img src="./assets/compact/auto.svg" width="210" alt="Automation and data · n8n, Ollama, MySQL, SQLite">
-  <img src="./assets/compact/ops-v3.svg" width="210" alt="Tools and security · Linux, Docker, Git, Suricata">
+  <img src="./assets/compact/languages-v4.svg" width="318" alt="Languages &amp; Frameworks · Python, Java, JavaScript, TypeScript, React, FastAPI">
+  <img src="./assets/compact/data-v4.svg" width="318" alt="Data · PostgreSQL, MariaDB, SQLite, MySQL, Oracle, SQL">
+  <br>
+  <img src="./assets/compact/automation-v4.svg" width="318" alt="Automation &amp; AI · n8n, Java, Ollama, Qwen, LMs / LLMs, Neural Networks">
+  <img src="./assets/compact/security-v4.svg" width="318" alt="Tools &amp; Security · Linux, Docker, Git, Suricata, GitHub Actions, Playwright">
 </p>
 
 <p align="center">
