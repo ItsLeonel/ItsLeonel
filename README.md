@@ -20,16 +20,17 @@ I’m a Software Engineering student at **Escuela Politécnica Nacional** in Qui
 <h2><img src="./assets/icons/featured.svg" width="23" height="23" alt=""> Featured Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/TheJhonatan144/LogistIA/tree/develop"><img src="./assets/compact/logistia.svg" width="318" alt="LogistIA · Telegram order automation with Python, FastAPI and n8n"></a>
-  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha"><img src="./assets/compact/kawsapacha.svg" width="318" alt="Kawsapacha · Guest data isolation and CSV reports with React, TypeScript and SQLite"></a>
+  <a href="https://github.com/TheJhonatan144/LogistIA/tree/develop"><img src="./assets/compact/logistia-v3.svg" width="210" alt="LogistIA · Telegram order automation with Python, FastAPI and n8n"></a>
+  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha"><img src="./assets/compact/kawsapacha-v3.svg" width="210" alt="Kawsapacha · Guest data isolation and CSV reports with React, TypeScript and SQLite"></a>
+  <a href="https://github.com/ItsLeonel/PROYECTO-SISITEMA-DE-CONTROL-DE-TRANSPORTE"><img src="./assets/compact/transport-v3.svg" width="210" alt="Bus Registry · Bus and owner registration with Java Swing, JDBC and MySQL"></a>
 </p>
 
 <h2><img src="./assets/icons/stack.svg" width="23" height="23" alt=""> Tech Stack</h2>
 
 <p align="center">
-  <img src="./assets/compact/dev.svg" width="210" alt="Development · Python, FastAPI, React, TypeScript">
+  <img src="./assets/compact/languages-v3.svg" width="210" alt="Languages · Python, TypeScript, Java, JavaScript">
   <img src="./assets/compact/auto.svg" width="210" alt="Automation and data · n8n, Ollama, MySQL, SQLite">
-  <img src="./assets/compact/ops.svg" width="210" alt="DevOps · Linux, Docker, Git, GitHub Actions">
+  <img src="./assets/compact/ops-v3.svg" width="210" alt="Tools and security · Linux, Docker, Git, Suricata">
 </p>
 
 <p align="center">
