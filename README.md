@@ -4,29 +4,35 @@
 </picture>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/typing-still.svg">
-  <source media="(max-width: 600px)" srcset="./assets/typing-mobile.svg">
-  <img src="./assets/typing.svg" width="100%" alt="Hola. Soy Leonel Morales. Estudiante de Ingeniería en Software. My interests include backend, frontend, automation, n8n, AWS and software architecture.">
+  <source media="(max-width: 600px)" srcset="./assets/compact/typing-mobile.svg">
+  <img src="./assets/compact/typing.svg" width="100%" alt="Hola. Soy Leonel Morales. Estudiante de Ingeniería en Software. My interests include backend, frontend, automation, n8n, AWS, data integration and reporting.">
 </picture>
 
-Busco **prácticas preprofesionales en Quito**. Desarrollo APIs, integro bases de datos y automatizo procesos con Python y n8n.
+<h2><img src="./assets/icons/about.svg" width="23" height="23" alt=""> About Me</h2>
 
-<h2><img src="./assets/icons/featured.svg" width="23" height="23" alt=""> Proyectos destacados</h2>
+I’m a Software Engineering student at **Escuela Politécnica Nacional** in Quito. I build APIs, automate workflows with **n8n**, and turn data from different sources into reports. I’m looking for a software development internship.
 
-**[LogistIA](https://github.com/TheJhonatan144/LogistIA/tree/develop) · Automatización de pedidos**  
-Usé n8n para conectar Telegram con un servicio en FastAPI que permite registrar pedidos, consultar su estado y planificar despachos. Trabajé en la extracción de datos con Ollama y la validación de inventario en SQLite.  
-[Flujo de n8n](https://github.com/TheJhonatan144/LogistIA/blob/8155efaf4499b9e8750f7fc743a473ef7f579b1c/n8n/workflow_logistia.json) · [Código de la API](https://github.com/TheJhonatan144/LogistIA/blob/8155efaf4499b9e8750f7fc743a473ef7f579b1c/app/services/order_service.py)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/compact/focus-mobile.svg">
+  <img src="./assets/compact/focus.svg" width="100%" alt="Software Development · AI &amp; Process Automation · Data Integration &amp; Reporting">
+</picture>
 
-**[Kawsapacha](https://github.com/ItsLeonel/OptiCode-Kawsapacha) · Huertos comunitarios**  
-Coordiné al equipo de desarrollo, separé los datos de visitantes y usuarios registrados e incorporé la exportación de reportes en CSV. Automaticé pruebas en Linux con Docker y GitHub Actions.  
-[Pruebas de aislamiento](https://github.com/ItsLeonel/OptiCode-Kawsapacha/pull/63) · [Reportes CSV](https://github.com/ItsLeonel/OptiCode-Kawsapacha/blob/main/frontend/src/features/my-garden/journal/report-csv.ts) · [Integración continua](https://github.com/ItsLeonel/OptiCode-Kawsapacha/blob/main/.github/workflows/railway-smoke.yml)
+<h2><img src="./assets/icons/featured.svg" width="23" height="23" alt=""> Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/TheJhonatan144/LogistIA/tree/develop"><img src="./assets/compact/logistia.svg" width="318" alt="LogistIA · Telegram order automation with Python, FastAPI and n8n"></a>
+  <a href="https://github.com/ItsLeonel/OptiCode-Kawsapacha"><img src="./assets/compact/kawsapacha.svg" width="318" alt="Kawsapacha · Guest data isolation and CSV reports with React, TypeScript and SQLite"></a>
+</p>
 
 <h2><img src="./assets/icons/stack.svg" width="23" height="23" alt=""> Tech Stack</h2>
 
-**Desarrollo** &nbsp; `Python` `FastAPI` `TypeScript` `React`  
-**Automatización y datos** &nbsp; `n8n` `Ollama` `SQL` `SQLite`  
-**Herramientas** &nbsp; `Linux` `Git` `Docker` `GitHub Actions`
+<p align="center">
+  <img src="./assets/compact/dev.svg" width="210" alt="Development · Python, FastAPI, React, TypeScript">
+  <img src="./assets/compact/auto.svg" width="210" alt="Automation and data · n8n, Ollama, MySQL, SQLite">
+  <img src="./assets/compact/ops.svg" width="210" alt="DevOps · Linux, Docker, Git, GitHub Actions">
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/leonel-morales-58107b339"><img src="./assets/contact/linkedin.svg" width="188" alt="LinkedIn · Leonel Morales"></a>
-  <a href="https://wa.me/message/3G5CRQA4AJW3L1"><img src="./assets/contact/whatsapp.svg" width="188" alt="WhatsApp Business"></a>
+  <a href="https://www.linkedin.com/in/leonel-morales-58107b339"><img src="./assets/contact/linkedin.svg" width="176" alt="LinkedIn · Leonel Morales"></a>
+  <a href="https://wa.me/message/3G5CRQA4AJW3L1"><img src="./assets/compact/whatsapp.svg" width="176" alt="WhatsApp Business · Leonel Morales"></a>
 </p>
