@@ -10,9 +10,9 @@
 
 <h2><img src="./assets/icons/about.svg" width="23" height="23" alt=""> About Me</h2>
 
-I’m a Software Engineering student at **Escuela Politécnica Nacional** in Quito, Ecuador. I build REST APIs, work with relational databases, and automate workflows with **n8n**.
+I’m a Software Engineering student at **Escuela Politécnica Nacional** in Quito, Ecuador, focused on **software development, data integration, and process automation**. I build web applications and REST APIs, work with relational databases, and automate workflows with Python and n8n.
 
-In LogistIA, I worked with **Qwen** models through Ollama to extract order details from Telegram messages. In Kawsapacha, I led a student team and added CSV reports to help community members track their garden activities. I’m seeking an internship focused on **software development, data integration, and automation**.
+I’m particularly interested in using AI to turn unstructured information into data that teams can analyze and report on. I value maintainable code, automated testing, and clear communication when working with others.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/compact/focus-mobile.svg">
